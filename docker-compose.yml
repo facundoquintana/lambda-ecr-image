@@ -1,0 +1,10 @@
+services:
+  lambda:
+    image: lambda-ecr-image
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "9000:8080"
+    container_name: lambda-ecr-image
+    command: ["index.handler"]

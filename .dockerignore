@@ -1,0 +1,29 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de sistema
+.DS_Store
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
+
+# Archivos de pruebas y cobertura
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+
+# Documentación generada
+docs/_build/
+
+# Otros
+*.log
+docker-compose.yml

@@ -1,0 +1,2 @@
+# Dependencias para AWS Lambda
+# boto3  # SDK de AWS para Python (descomentarlo si es necesario)
